@@ -9,3 +9,6 @@ Each promoted repository is popular at the beginning by default. Also it is poss
 
 #### Hopeless
 -
+
+## Blockers
+Sometimes, a repo has a big number of clones. Unfortunately we are not able to gather this number. Though, those repositories are useful but not promising any more. 
