@@ -1,1 +1,2 @@
-Welcome to the gitmostwanted.com wiki!
+Pages:
+- [[A dead repository detection|A-dead-repository-detection]]
