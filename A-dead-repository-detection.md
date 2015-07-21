@@ -5,6 +5,7 @@ Each promoted repository is popular at the beginning by default. Also it is poss
 
 #### Promising
 - ansible/ansible
+- jkbrzt/httpie
 
 #### Hopeless
 -
