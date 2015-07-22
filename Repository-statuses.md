@@ -2,7 +2,7 @@
 Nothing to describe.
 
 ## New
-Default status for a repository.
+Default status of a repository.
 
 ## Promising
 Can be applied only to a new repositories.
