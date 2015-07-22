@@ -1,7 +1,9 @@
 * Promising
 * New
 * Unknown
-* Deleted
+
+## Deleted
+During the update process of a repository the 404 or similar status was returned from GitHub API. This procedure should be repeated more than once before the physical removal.
 
 ## Hopeless
 ### An assumption
