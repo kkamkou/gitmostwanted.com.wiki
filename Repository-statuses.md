@@ -1,9 +1,5 @@
-## Promising
-
-## New
-
-## Unknown
-
-## Deleted
-
-## Hopeless
+* Promising
+* New
+* Unknown
+* Deleted
+* [[Hopeless|Repository-status-hopeless]]
