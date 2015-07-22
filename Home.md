@@ -1,3 +1,4 @@
 Concepts:
-- [[A dead repository|A-dead-repository]]
-- [[Maturity|Maturity]]
+- [[A dead repository|Repository-status-hopeless]]
+- [[Maturity|Repository-maturity]]
+- [[Statuses|Repository-statuses]]
