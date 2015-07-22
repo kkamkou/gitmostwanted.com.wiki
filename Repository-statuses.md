@@ -1,6 +1,11 @@
-* Promising
-* New
-* Unknown
+## Unknown
+Nothing to describe.
+
+## New
+Default status for a repository.
+
+## Promising
+Can be applied only to a new repositories.
 
 ## Deleted
 During the update process of a repository the 404 or similar status was returned from GitHub API. This procedure should be repeated more than once before the physical removal.
