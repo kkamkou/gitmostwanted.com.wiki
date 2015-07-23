@@ -14,6 +14,12 @@ During the update process of a repository the 404 or similar status was returned
 ### An assumption
 Each promoted repository is popular at the beginning by default. Also it is possible to have a number of repositories which are in trend right now. It doesn't mean that those repositories are useful. We can distinct such a repos by analysing the number of stargazers. If this difference is valuable, we can assume that the repo is dead.
 
+### Process
+1. Split the stars report
+2. Calculate the [[variance|https://en.wikipedia.org/wiki/Variance]]
+3. In case of high value, this repository has an anomaly
+4. tbd...
+
 ### Example
 
 #### Promising
