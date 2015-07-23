@@ -19,6 +19,7 @@ Each promoted repository is popular at the beginning by default. Also it is poss
 #### Promising
 - ansible/ansible
 - jkbrzt/httpie
+- airbnb/javascript
 
 #### Hopeless
 - kafan15536900/ADfree-Player-Offline
