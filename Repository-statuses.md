@@ -5,7 +5,7 @@ Nothing to describe.
 Default status of a repository.
 
 ## Promising
-Can be applied only to a new repositories.
+tbd...
 
 ## Deleted
 During the update process of a repository the 404 or similar status was returned from GitHub API. This procedure should be repeated more than once before the physical removal.
