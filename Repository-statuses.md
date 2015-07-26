@@ -23,17 +23,5 @@ Each promoted repository is popular at the beginning by default. Also it is poss
 4. Calculate mean value of segments
 5. If the value is small, apply `hopeless`. Otherwise `promising`
 
-### Example
-
-#### Promising
-- ansible/ansible
-- jkbrzt/httpie
-- airbnb/javascript
-
-#### Hopeless
-- kafan15536900/ADfree-Player-Offline
-- douglascrockford/RQ
-- etc.
-
 ### Blockers
 Sometimes, a repo has a big number of clones. Unfortunately we are not able to gather this number. Though, those repositories are useful but not promising any more. 
