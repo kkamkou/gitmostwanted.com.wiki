@@ -18,7 +18,7 @@ Each promoted repository is popular at the beginning by default. Also it is poss
   - In case of high value (>= 1000), this repository has an anomaly, replace it with a value (1)
   - Save the whole segment otherwise
 4. Calculate mean value of segments
-5. If the value is small, apply `hopeless`. Otherwise `promising`
+5. If the value is small (less or equals 1), apply `hopeless`. Otherwise `promising`
 6. Every two months the status is changed to `new`
 
 ### Blockers
