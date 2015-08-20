@@ -5,7 +5,7 @@ Nothing to describe.
 Default status of a repository.
 
 ## Deleted
-In case the [[worth|Repository-worth]] value is less than `0`, a repository should be physically removed from the database.
+In case the [[worth|Repository-worth]] value is less than `0`, a repository should be physically removed from the database. With value of `0`, a repository has this status.
 
 ## Promising
 ### An assumption
