@@ -5,7 +5,7 @@ Nothing to describe.
 Default status of a repository.
 
 ## Deleted
-During the update process of a repository the 404 or similar status was returned from GitHub API. This procedure should be repeated more than once before the physical removal.
+In case the [[worth|Repository-worth]] value is less than `0`, a repository should be physically removed from the database.
 
 ## Promising
 ### An assumption
