@@ -8,4 +8,4 @@ Every repository has the `worth` column. This column represents the weight of a 
 
 ### Decrease
 - A repository had the [[hopeless|Repository-statuses#hopeless]] status in the previous month.
-- During the description-update process, GitHub replied with the 404 code.
+- During the update process of a repository the 404 or similar status was returned from GitHub API.
