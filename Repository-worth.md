@@ -1,0 +1,11 @@
+Every repository has the `worth` column. This column represents the weight of a repository among others.
+
+**Default value:** 3
+
+## Conditions
+### Increase
+- A repository had the [[promising|Repository-statuses#promising]] status in the previous month.
+
+### Decrease
+- A repository had the [[hopeless|Repository-statuses#hopeless]] status in the previous month.
+- During the description-update process, GitHub replied with the 404 code.
