@@ -1,5 +1,5 @@
 ## Unknown
-Nothing to describe.
+A repository is waiting for the status to be applied to it. 
 
 ## New
 Default status of a repository.
