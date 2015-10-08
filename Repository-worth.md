@@ -4,7 +4,7 @@ Every repository has the `worth` column. This column represents the weight of a 
 
 ## Conditions
 ### Increase
-- A repository had had the [[promising|Repository-statuses#promising]] status in the previous month before [[a new iteration|Repository-worth]].
+- A repository had had the [[promising|Repository-statuses#promising]] status in the previous month before a new iteration.
 
 ### Decrease
 - A repository had the [[hopeless|Repository-statuses#hopeless]] status in the previous month.
