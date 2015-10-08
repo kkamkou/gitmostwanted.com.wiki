@@ -2,7 +2,7 @@
 Some data is here. A repository is waiting for the status to be applied. 
 
 ## New
-Default status of a repository. No data gathered yet.
+Default status of a repository. No data has been gathered yet.
 
 ## Deleted
 In case the [[worth|Repository-worth]] value is less than `0`, a repository should be physically removed from the database. With the value of `0` a repository gets this status.
