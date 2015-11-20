@@ -14,10 +14,10 @@ Each promoted repository is popular at the beginning by default. Also it is poss
 ### Process
 1. For a [[mature|Repository-maturity]] repository, gmw downloads the list of stars/forks for one months (28 days).
 2. Split the stars report by segments (7 segments: 28/4)
-3. Calculate the [[variance|https://en.wikipedia.org/wiki/Variance]] of each segment
-  - In case of high value (>= 1000), this repository has an anomaly, replace it with a value (1)
-  - Save the whole segment otherwise
-4. Calculate mean value of segments
+3. Calculates the [[variance|https://en.wikipedia.org/wiki/Variance]] of each segment
+  - In case of high value (>= 1000), this repository has an anomaly, the segment value is replaced with a new value (1)
+  - Saves the value otherwise
+4. Calculates mean value of segments
 5. If the value is small (less or equals 1), apply `hopeless`. Otherwise `promising`
 6. Every two months the status is changed to `new`
 7. [#127](https://github.com/kkamkou/gitmostwanted.com/issues/127)
