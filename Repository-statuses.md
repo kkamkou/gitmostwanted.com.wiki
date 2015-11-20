@@ -12,7 +12,7 @@ In case the [[worth|Repository-worth]] value is less than `0`, a repository shou
 Each promoted repository is popular at the beginning by default. Also it is possible to have a number of repositories which are in trend right now. It doesn't mean that those repositories are useful. We can distinct such a repos by analysing the number of stargazers. If this difference is valuable, we can assume that the repo is dead.
 
 ### Process
-1. For a [[mature|Repository-maturity]] repository, gmw downloads the list of stars for one months (28 days).
+1. For a [[mature|Repository-maturity]] repository, gmw downloads the list of stars/forks for one months (28 days).
 2. Split the stars report by segments (7 segments: 28/4)
 3. Calculate the [[variance|https://en.wikipedia.org/wiki/Variance]] of each segment
   - In case of high value (>= 1000), this repository has an anomaly, replace it with a value (1)
