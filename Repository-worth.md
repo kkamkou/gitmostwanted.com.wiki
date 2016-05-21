@@ -9,4 +9,4 @@ Every repository has the `worth` column. This column represents the weight of a 
 ### Decrease
 - A repository had the [[hopeless|Repository-statuses#hopeless]] status in the previous month.
 - During the update process of a repository the `404` or similar status was returned from GitHub API.
-- The mean value at the [[process|Repository-statuses#process]] step is lower than the previous value within the two months range.
+- The latest `mean` value([[process|Repository-statuses#process]] step) is lower than the previous value within the two months range.
