@@ -18,7 +18,7 @@ Each promoted repository is popular at the beginning by default. Also it is poss
   - In case of high value (>= 1000), this repository has an anomaly, the segment value is replaced with a new value (1)
   - Saves the value otherwise
 4. Calculates mean value of segments
-5. If it small (less or equals 1), apply `hopeless`. Otherwise `promising`
+5. If it is small (less or equals 1), apply `hopeless`. Otherwise `promising`
 6. Every two months the status is changed to `new`. A new iteration is started.
 7. [#127](https://github.com/kkamkou/gitmostwanted.com/issues/127)
 
