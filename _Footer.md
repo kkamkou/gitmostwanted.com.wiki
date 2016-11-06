@@ -1,0 +1,1 @@
+[Index](https://github.com/kkamkou/gitmostwanted.com/wiki) | [Site](http://gitmostwanted.com/)
