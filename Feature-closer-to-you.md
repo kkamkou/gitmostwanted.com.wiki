@@ -1,1 +1,3 @@
-see #161
+- minimum number of similar disliked repos should be around 3
+- minimum number of similar liked repos should be 1
+- neutral attitude is ignored
