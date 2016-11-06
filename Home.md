@@ -1,4 +1,4 @@
-The gitmostwanted.com project analyses [githubarchive](https://www.githubarchive.org/) data in order to highlight the most interesting repositories and exclude others.
+[gitmostwanted.com](http://gitmostwanted.com/) project analyses [githubarchive](https://www.githubarchive.org/) data in order to highlight the most interesting repositories and exclude others.
 
 ### Concepts
 - [[Maturity|Repository-maturity]]
