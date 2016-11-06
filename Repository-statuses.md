@@ -9,7 +9,7 @@ In case the [[worth|Repository-worth]] value is less than `0`, the repository sh
 
 ## Promising
 ### An assumption
-Each promoted repository is popular at the beginning by default. Also it is possible to have a number of repositories which are in trend right now. It doesn't mean that those repositories are useful. We can distinct such repos by analysing the number of stargazers (refs #127). If this difference is valuable, we can assume that the repo is dead.
+Each promoted repository is popular at the beginning by default. Also it is possible to have a number of repositories which are in trend right now. It doesn't mean that those repositories are useful. We can distinct such repos by analysing the number of stargazers (refs [#127](https://github.com/kkamkou/gitmostwanted.com/issues/127)). If this difference is valuable, we can assume that the repo is dead.
 
 ### Process
 1. For a [[mature|Repository-maturity]] repository, gmw downloads the list of stars/forks for one months (28 days).
