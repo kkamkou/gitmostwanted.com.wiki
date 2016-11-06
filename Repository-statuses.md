@@ -1,15 +1,15 @@
 ## Unknown
-Some data is here. A repository is waiting for the status to be applied. 
+Some data is here. Repository is waiting for the status to be applied.
 
 ## New
-Default status of a repository. No data has been gathered yet.
+No data has been gathered yet. Default status of a repository.
 
 ## Deleted
-In case the [[worth|Repository-worth]] value is less than `0`, a repository should be physically removed from the database. With the value of `0` a repository gets this status.
+In case the [[worth|Repository-worth]] value is less than `0`, the repository should be physically removed from the database. In casae of `0` the repository gets this status.
 
 ## Promising
 ### An assumption
-Each promoted repository is popular at the beginning by default. Also it is possible to have a number of repositories which are in trend right now. It doesn't mean that those repositories are useful. We can distinct such a repos by analysing the number of stargazers. If this difference is valuable, we can assume that the repo is dead.
+Each promoted repository is popular at the beginning by default. Also it is possible to have a number of repositories which are in trend right now. It doesn't mean that those repositories are useful. We can distinct such repos by analysing the number of stargazers (refs #127). If this difference is valuable, we can assume that the repo is dead.
 
 ### Process
 1. For a [[mature|Repository-maturity]] repository, gmw downloads the list of stars/forks for one months (28 days).
