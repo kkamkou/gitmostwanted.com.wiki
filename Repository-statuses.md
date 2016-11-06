@@ -22,8 +22,11 @@ Each promoted repository is popular at the beginning by default. Also it is poss
 6. Every two months the status is changed to `new`. A new iteration is started.
 7. [refs #127](https://github.com/kkamkou/gitmostwanted.com/issues/127)
 
-### Blockers
-Sometimes, a repo has a big number of clones. Unfortunately we are not able to gather this number. Though, those repositories are useful but not promising any more.
+```
+Blockers:
+Sometimes, a repo has a big number of clones. Unfortunately we are not able to gather this number.
+Though, those repositories are useful but not promising any more.
+```
 
 ## Hopeless
 See the promising description.
