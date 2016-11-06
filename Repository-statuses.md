@@ -20,7 +20,7 @@ Each promoted repository is popular at the beginning by default. Also it is poss
 4. Calculates mean value of segments
 5. If it is small (less or equals 1), apply `hopeless`. Otherwise `promising`
 6. Every two months the status is changed to `new`. A new iteration is started.
-7. [#127](https://github.com/kkamkou/gitmostwanted.com/issues/127)
+7. [refs #127](https://github.com/kkamkou/gitmostwanted.com/issues/127)
 
 ### Blockers
 Sometimes, a repo has a big number of clones. Unfortunately we are not able to gather this number. Though, those repositories are useful but not promising any more.
