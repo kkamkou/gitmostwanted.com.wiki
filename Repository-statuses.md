@@ -19,9 +19,7 @@ Each promoted repository is popular at the beginning by default. Also it is poss
   - Otherwise save the value.
 4. Calculates mean value of segments
 5. If it is small (less or equals 1), apply `hopeless`. Otherwise `promising`.
-6. Every:
- - Two months; the `status` is changed to `new` (hence, jump to #1).
- - Two days; the `worth` value might be decreased if the current `mean` (#3) value is lower than the previous one (`-56 days`).
+6. Every two months the `status` is changed to `new` (hence, jump to #1).(`-56 days`).
 7. [refs #127](https://github.com/kkamkou/gitmostwanted.com/issues/127)
 
 ```
