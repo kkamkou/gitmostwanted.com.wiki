@@ -16,7 +16,6 @@ Each promoted repository is popular at the beginning by default. Also it is poss
 2. Split the stars report by segments (7 segments: 28/4)
 3. Calculates the [[variance|https://en.wikipedia.org/wiki/Variance]] of each segment
   - In case of high value (>= 1000), this repository has an anomaly, the segment value is replaced with a new value (`last known mean value` or `1`).
-  - Otherwise save the value.
 4. Calculates mean value of segments
 5. If it is small (less or equals 1), apply `hopeless`. Otherwise `promising`.
 6. Every two months the `status` is changed to `new` (hence, jump to #1).
