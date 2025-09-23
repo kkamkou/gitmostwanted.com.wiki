@@ -17,9 +17,9 @@ mv "${PATH_NEW}" current
 
 cd current
 
-GMW_GITHUB_SHA=$(cat github.sha)
+export GMW_GITHUB_SHA=$(cat github.sha)
 
-/usr/local/bin/docker-compose -f docker-compose.yml -f docker-compose-persistent.yml restart gmw_web gmw_celery
+/usr/local/bin/docker-compose -f docker-compose.yml -f docker-compose-persistent.yml up --detach --force-recreate gmw_web gmw_celery
 
 exit 0
 ```
